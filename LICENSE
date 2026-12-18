@@ -1,0 +1,36 @@
+TemPad License
+
+Copyright (c) 2026 Kassim Izuagbe. All rights reserved.
+
+TemPad (the app, the tempad and tp commands, the Claude Code plugin and the installer, together "the Software") is
+free to use, but it is not open source. By installing or using the Software you agree to these terms.
+
+1. Permission to use. You may download, install and use the Software, free of charge, on any number of Macs you own
+   or control, for personal or work use, including at a business.
+
+2. Restrictions. You may not, and may not let anyone else:
+   a. redistribute, sell, rent, lend, sublicense or host copies of the Software (share a link to this repository's
+      releases instead);
+   b. modify the Software or make works based on it, or remove or change its copyright or license notices;
+   c. reverse engineer, decompile or disassemble the Software, except where the law where you live allows it
+      despite this restriction.
+
+3. Third-party software. The Software includes open-source components that are licensed to you under their own
+   terms, listed in THIRD-PARTY-NOTICES.md. Nothing in this license limits your rights under those terms.
+
+4. Ownership. The Software is licensed, not sold. The copyright holder keeps all rights not expressly granted here.
+
+5. Your data. The Software keeps your data on your Mac. You are responsible for your data and for backing it up.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+   NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+7. Limitation of liability. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, INCLUDING LOST DATA OR LOST TIME RECORDS, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+8. Termination. This license ends automatically if you break its terms. When it ends, stop using the Software and
+   delete your copies of it. Sections 3 to 7 continue to apply.
+
+9. Changes. Later versions of the Software may come with a different license. Each version is licensed under the
+   terms that came with it.
